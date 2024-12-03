@@ -1,6 +1,5 @@
 * [[appointment-planner]]
 * [[Struktur]]
-  * [[Benutzer]]
   * [[Rechte]]
   * [[Produkt]]
     * [[Produkt-Admin]]
@@ -16,5 +15,6 @@
 * [[Backend]]
   * [[Datenbank]]
 * [[Auth0]]
+* [[Benutzer]]
   * [[Account]]
   * [[Gastzugang]]
