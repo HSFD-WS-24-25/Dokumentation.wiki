@@ -1,0 +1,1 @@
+Das [Backend](Backend) ist der funktionale Teil unseres Produktes. Es ist über https://backend-and-database.azurewebsites.net erreichbar.

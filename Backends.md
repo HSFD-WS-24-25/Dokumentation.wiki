@@ -1,1 +1,0 @@
-Das [Backend](https://github.com/HSFD-WS-24-25/Dokumentation/wiki/Backend) ist der funktionale Teil unseres Produktes. Es ist über https://backend-and-database.azurewebsites.net erreichbar.
