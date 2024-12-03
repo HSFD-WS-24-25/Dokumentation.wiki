@@ -1,1 +1,1 @@
-Die Organisation ist die Einheit, welche ein [Unternehmen](Unternehmen) darstellt.
+Die Organisation ist die Einheit, welche ein Unternehmen darstellt.
