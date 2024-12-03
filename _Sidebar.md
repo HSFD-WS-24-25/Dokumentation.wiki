@@ -11,6 +11,7 @@
     * [[Organisator]]
   * [[Veranstaltung]]
 
+* [[Microsoft-Azure]]
 * [[Frontend]]
 * [[Backend]]
   * [[Datenbank]]
