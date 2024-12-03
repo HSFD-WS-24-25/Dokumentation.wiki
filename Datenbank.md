@@ -1,0 +1,1 @@
+In der [Datenbank](Datenbank) werden die [Benutzer](Benutzer) und ihre [Rechte](Rechte) verwaltet.
