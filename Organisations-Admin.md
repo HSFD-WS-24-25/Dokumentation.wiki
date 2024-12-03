@@ -1,0 +1,1 @@
+Ein Organisations-Admin ist ein Nutzer, der eine [Organisation](Organisation) verwaltet
