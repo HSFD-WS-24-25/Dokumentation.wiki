@@ -1,0 +1,1 @@
+Die Instanz ist die größte Einheit unseres Systems. In ihr werden die [Organisation](Organisationen )verwaltet.
