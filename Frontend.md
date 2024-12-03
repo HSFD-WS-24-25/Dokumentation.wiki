@@ -1,0 +1,1 @@
+Das [Frontend](Frontend) ist der Visuelle Part unseres Produktes. Es ist über [https://eventplanner.azurewebsites.net/](https://eventplanner.azurewebsites.net/) erreichbar.
