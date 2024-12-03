@@ -1,1 +1,1 @@
-Welcome to the Dokumentation wiki!
+Das ist die Wiki für unser Produkt ["appointment planner"](appointment-planner).
