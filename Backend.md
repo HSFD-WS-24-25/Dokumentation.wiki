@@ -1,1 +1,2 @@
 Das [Backend](Backend) ist der funktionale Teil unseres Produktes. Es ist über https://backend-and-database.azurewebsites.net erreichbar.
+Außerdem ist es intern in [Microsoft Azure](Microsoft-Azure) mit der [Datenbank](Datenbank) verbunden.
