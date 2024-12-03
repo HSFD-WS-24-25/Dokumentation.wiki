@@ -1,1 +1,1 @@
-Der Instanz-Admin ist der Benutzer mit den meisten Rechten. Er verwaltet die Vergabe von [Organisationen](Organisation) an [Organisation-Admins](Organisation-Admin)
+Der Instanz-Admin ist der Benutzer mit den meisten Rechten. Er verwaltet die Vergabe von [Organisationen](Organisation) an [Organisation-Admins](Organisation Admin)
