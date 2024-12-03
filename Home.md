@@ -1,1 +1,22 @@
 Das ist die Wiki für unser Produkt ["appointment planner"](appointment-planner).
+
+* [[appointment-planner]]
+* [[Struktur]]
+  * [[Rechte]]
+  * [[Produkt]]
+    * [[Produkt-Admin]]
+  * [[Instanz]]
+    * [[Instanz-Admin]]
+  * [[Organisation]]
+    * [[Organisation-Admin]]
+    * [[Organisator]]
+  * [[Veranstaltung]]
+
+* [[Microsoft-Azure]]
+* [[Frontend]]
+* [[Backend]]
+  * [[Datenbank]]
+* [[Auth0]]
+* [[Benutzer]]
+  * [[Account]]
+  * [[Gastzugang]]
