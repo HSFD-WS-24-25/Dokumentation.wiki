@@ -1,0 +1,1 @@
+Mit dem [appointment planner](appointment-planner) lassen sich Veranstaltungen organisieren
