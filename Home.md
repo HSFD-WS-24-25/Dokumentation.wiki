@@ -1,5 +1,6 @@
 Das ist die Wiki für unser Produkt ["appointment planner"](appointment-planner).
 
+Stand 2024.12.03
 * [[appointment-planner]]
 * [[Struktur]]
   * [[Rechte]]
