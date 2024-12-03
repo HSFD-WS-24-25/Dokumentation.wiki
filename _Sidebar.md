@@ -1,4 +1,4 @@
-* [["appointment-planner"]]
+* [[appointment-planner]]
 * [[Struktur]]
   * [[Benutzer]]
   * [[Rechte]]
