@@ -6,7 +6,7 @@ Sidebar, Stand 2024.12.03:
 * [[Struktur]]
   * [[Rechte]]
   * [[Produkt]]
-    * [[Produkt-Admin]]
+    * [[Produkt-Owner]]
   * [[Instanz]]
     * [[Instanz-Admin]]
   * [[Organisation]]
