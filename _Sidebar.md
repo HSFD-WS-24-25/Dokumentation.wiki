@@ -2,7 +2,7 @@
 * [[Struktur]]
   * [[Rechte]]
   * [[Produkt]]
-    * [[Produkt-Admin]]
+    * [[Produkt-Owner]]
   * [[Instanz]]
     * [[Instanz-Admin]]
   * [[Organisation]]
