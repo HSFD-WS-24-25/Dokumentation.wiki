@@ -2,4 +2,4 @@ In diesem Abschnitt wird die [Struktur](Struktur) und somit die logischen Verbin
 
 Die größte und äußerste Einheit wird von dem gesamten [Produkt](Produkt) gebildet. Darin werden durch den [Produkt-Admin](Produkt-Admin) alle [Instanzen](Instanz) verwaltet.
 
-![Strukturplan vom 03.12.2024](https://github.com/HSFD-WS-24-25/Dokumentation/blob/main/Strukturplan.jpg)
+![Produktstruktur vom 04.12.2024](https://github.com/HSFD-WS-24-25/Dokumentation/blob/main/Produktstruktur.drawio.png)
